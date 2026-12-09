@@ -1,0 +1,26 @@
+&control
+  calculation = 'scf', prefix = 'taas', outdir = './tmp', pseudo_dir = '../pseudo'
+/
+&system
+  ibrav = 0, nat = 4, ntyp = 2,
+  ecutwfc = 84.0, ecutrho = 336.0,
+  noncolin = .true., lspinorb = .true.,
+  occupations = 'smearing', smearing = 'mv', degauss = 0.01
+/
+&electrons
+  conv_thr = 1e-10
+/
+ATOMIC_SPECIES
+ Ta 180.948 Ta-sp_r.upf
+ As  74.922 As-d_r.upf
+CELL_PARAMETERS angstrom
+  3.437000  0.000000  0.000000
+  0.000000  3.437000  0.000000
+ -1.718500 -1.718500  5.828000
+ATOMIC_POSITIONS crystal
+ Ta 0.250 0.750 0.500
+ Ta 0.000 0.000 0.000
+ As 0.667 0.167 0.334
+ As 0.417 0.417 0.834
+K_POINTS automatic
+ 8 8 8 0 0 0

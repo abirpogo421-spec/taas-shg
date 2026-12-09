@@ -1,0 +1,4 @@
+&inputpp
+  outdir = './tmp', prefix = 'taas', seedname = 'taas',
+  write_amn = .true., write_mmn = .true., write_unk = .false.
+/

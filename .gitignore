@@ -1,0 +1,10 @@
+# outputs of the notebooks and scripts; the stored runs in data/ are kept
+data/*
+!data/README.md
+!data/shg_taas32_*.npz
+!data/*_relation_*.npz
+figures/
+scripts/data/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
